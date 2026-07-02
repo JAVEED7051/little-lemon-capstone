@@ -1,0 +1,47 @@
+.hero{
+    background:#495E57;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:60px 80px;
+}
+
+.hero-text{
+    width:45%;
+}
+
+.hero h1{
+    font-size:64px;
+    color:#F4CE14;
+}
+
+.hero h2{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+.reserve-btn{
+    background:#F4CE14;
+    color:black;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.hero-image img{
+    width:380px;
+    height:420px;
+    object-fit:cover;
+    border-radius:16px;
+}
